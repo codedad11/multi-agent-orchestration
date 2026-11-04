@@ -1,0 +1,16 @@
+[project]
+name = "multi-agent-orchestration"
+version = "0.1.0"
+description = "Multi-agent orchestration: specialized agents with handoffs, shared blackboard, and turn-taking"
+requires-python = ">=3.9"
+dependencies = [
+    "pydantic>=2.0",
+    "typing-extensions>=4.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
